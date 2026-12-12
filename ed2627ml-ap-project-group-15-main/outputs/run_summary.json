@@ -1,0 +1,14 @@
+{
+  "penalties_removed": 388,
+  "rows_used": 33792,
+  "split_sizes": {
+    "train": 20130,
+    "val": 6795,
+    "test": 6867
+  },
+  "best_family_validation": "logreg",
+  "best_params": {
+    "C": 10.0
+  },
+  "best_strategy": "none"
+}

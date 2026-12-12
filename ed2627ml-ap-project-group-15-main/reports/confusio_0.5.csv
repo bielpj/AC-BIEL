@@ -1,0 +1,7 @@
+model,TN,FP,FN,TP,accuracy,precisio,recall,f1
+baseline (model inicial),3494,12,374,15,0.901,0.556,0.039,0.072
+logística completa (model inicial),3476,30,349,40,0.903,0.571,0.103,0.174
+gradient boosting (model inicial),3470,36,347,42,0.902,0.538,0.108,0.18
+basic (2n model),3494,12,374,15,0.901,0.556,0.039,0.072
+configurable (2n model),3476,30,349,40,0.903,0.571,0.103,0.174
+StatsBomb (benchmark),3474,32,334,55,0.906,0.632,0.141,0.231

@@ -1,0 +1,38 @@
+{
+  "raw_shots_extracted": 34181,
+  "rows_dropped": {
+    "missing_location": 0,
+    "off_pitch": 1
+  },
+  "skipped_matches": [],
+  "summary": {
+    "n_shots": 34180,
+    "n_matches": 1374,
+    "goal_rate": 0.1159,
+    "shots_per_competition": {
+      "FIFA World Cup 2018": 1667,
+      "FIFA World Cup 2022": 1453,
+      "La Liga 2004/05": 158,
+      "La Liga 2005/06": 433,
+      "La Liga 2006/07": 681,
+      "La Liga 2007/08": 700,
+      "La Liga 2008/09": 765,
+      "La Liga 2009/10": 843,
+      "La Liga 2010/11": 739,
+      "La Liga 2011/12": 873,
+      "La Liga 2012/13": 721,
+      "La Liga 2013/14": 810,
+      "La Liga 2014/15": 931,
+      "La Liga 2015/16": 9168,
+      "La Liga 2016/17": 882,
+      "La Liga 2017/18": 971,
+      "La Liga 2018/19": 887,
+      "La Liga 2019/20": 752,
+      "La Liga 2020/21": 839,
+      "Premier League 2015/16": 9907
+    },
+    "penalties": 388,
+    "max_distance_to_goal": 86.14,
+    "goal_x_reference": 120.0
+  }
+}

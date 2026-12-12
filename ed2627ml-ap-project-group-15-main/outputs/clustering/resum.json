@@ -1,0 +1,16 @@
+{
+  "jugadors": 78,
+  "k": 2,
+  "variables": [
+    "dist_mitjana",
+    "angle_mitja",
+    "pct_fora_area",
+    "pct_cap",
+    "pct_esquerra",
+    "pct_primer_toc",
+    "pct_pressio",
+    "pct_un_contra_un",
+    "pct_pilota_aturada",
+    "xg_per_xut"
+  ]
+}

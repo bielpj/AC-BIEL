@@ -1,0 +1,181 @@
+model,llindar,precisio,recall,f1,gols_predits
+baseline (model inicial),0.02,0.102,0.992,0.186,3769
+baseline (model inicial),0.04,0.122,0.936,0.216,2975
+baseline (model inicial),0.06,0.15,0.853,0.255,2210
+baseline (model inicial),0.08,0.172,0.753,0.281,1699
+baseline (model inicial),0.1,0.192,0.635,0.294,1289
+baseline (model inicial),0.12,0.207,0.555,0.301,1044
+baseline (model inicial),0.14,0.228,0.483,0.31,823
+baseline (model inicial),0.16,0.258,0.437,0.324,659
+baseline (model inicial),0.18,0.267,0.383,0.315,558
+baseline (model inicial),0.2,0.289,0.326,0.307,439
+baseline (model inicial),0.22,0.327,0.298,0.312,355
+baseline (model inicial),0.24,0.365,0.267,0.309,285
+baseline (model inicial),0.26,0.385,0.237,0.293,239
+baseline (model inicial),0.28,0.432,0.195,0.269,176
+baseline (model inicial),0.3,0.454,0.177,0.255,152
+baseline (model inicial),0.32,0.433,0.141,0.213,127
+baseline (model inicial),0.34,0.436,0.113,0.18,101
+baseline (model inicial),0.36,0.464,0.1,0.165,84
+baseline (model inicial),0.38,0.487,0.095,0.159,76
+baseline (model inicial),0.4,0.492,0.08,0.137,63
+baseline (model inicial),0.42,0.5,0.067,0.118,52
+baseline (model inicial),0.44,0.5,0.062,0.11,48
+baseline (model inicial),0.46,0.525,0.054,0.098,40
+baseline (model inicial),0.48,0.529,0.046,0.085,34
+baseline (model inicial),0.5,0.556,0.039,0.072,27
+baseline (model inicial),0.52,0.565,0.033,0.063,23
+baseline (model inicial),0.54,0.619,0.033,0.063,21
+baseline (model inicial),0.56,0.65,0.033,0.064,20
+baseline (model inicial),0.58,0.632,0.031,0.059,19
+baseline (model inicial),0.6,0.643,0.023,0.045,14
+logística completa (model inicial),0.02,0.111,0.977,0.199,3429
+logística completa (model inicial),0.04,0.136,0.91,0.237,2600
+logística completa (model inicial),0.06,0.165,0.835,0.276,1967
+logística completa (model inicial),0.08,0.191,0.751,0.304,1529
+logística completa (model inicial),0.1,0.222,0.686,0.336,1202
+logística completa (model inicial),0.12,0.248,0.614,0.353,965
+logística completa (model inicial),0.14,0.272,0.553,0.365,790
+logística completa (model inicial),0.16,0.306,0.506,0.381,644
+logística completa (model inicial),0.18,0.341,0.46,0.392,525
+logística completa (model inicial),0.2,0.363,0.424,0.391,455
+logística completa (model inicial),0.22,0.379,0.383,0.381,393
+logística completa (model inicial),0.24,0.405,0.357,0.38,343
+logística completa (model inicial),0.26,0.407,0.311,0.353,297
+logística completa (model inicial),0.28,0.424,0.288,0.343,264
+logística completa (model inicial),0.3,0.439,0.26,0.326,230
+logística completa (model inicial),0.32,0.455,0.231,0.307,198
+logística completa (model inicial),0.34,0.456,0.211,0.288,180
+logística completa (model inicial),0.36,0.463,0.195,0.275,164
+logística completa (model inicial),0.38,0.486,0.185,0.268,148
+logística completa (model inicial),0.4,0.528,0.172,0.26,127
+logística completa (model inicial),0.42,0.539,0.159,0.246,115
+logística completa (model inicial),0.44,0.571,0.154,0.243,105
+logística completa (model inicial),0.46,0.57,0.126,0.206,86
+logística completa (model inicial),0.48,0.545,0.108,0.18,77
+logística completa (model inicial),0.5,0.571,0.103,0.174,70
+logística completa (model inicial),0.52,0.581,0.093,0.16,62
+logística completa (model inicial),0.54,0.556,0.077,0.135,54
+logística completa (model inicial),0.56,0.542,0.067,0.119,48
+logística completa (model inicial),0.58,0.533,0.062,0.111,45
+logística completa (model inicial),0.6,0.526,0.051,0.094,38
+gradient boosting (model inicial),0.02,0.118,0.923,0.21,3035
+gradient boosting (model inicial),0.04,0.144,0.853,0.247,2302
+gradient boosting (model inicial),0.06,0.166,0.779,0.274,1822
+gradient boosting (model inicial),0.08,0.193,0.717,0.304,1445
+gradient boosting (model inicial),0.1,0.216,0.653,0.324,1177
+gradient boosting (model inicial),0.12,0.235,0.596,0.337,986
+gradient boosting (model inicial),0.14,0.256,0.558,0.351,849
+gradient boosting (model inicial),0.16,0.271,0.496,0.351,712
+gradient boosting (model inicial),0.18,0.302,0.468,0.367,602
+gradient boosting (model inicial),0.2,0.33,0.442,0.378,521
+gradient boosting (model inicial),0.22,0.34,0.409,0.371,467
+gradient boosting (model inicial),0.24,0.345,0.362,0.353,409
+gradient boosting (model inicial),0.26,0.36,0.324,0.341,350
+gradient boosting (model inicial),0.28,0.378,0.288,0.327,296
+gradient boosting (model inicial),0.3,0.378,0.247,0.299,254
+gradient boosting (model inicial),0.32,0.381,0.213,0.273,218
+gradient boosting (model inicial),0.34,0.382,0.188,0.252,191
+gradient boosting (model inicial),0.36,0.405,0.175,0.244,168
+gradient boosting (model inicial),0.38,0.415,0.157,0.228,147
+gradient boosting (model inicial),0.4,0.432,0.147,0.219,132
+gradient boosting (model inicial),0.42,0.478,0.139,0.215,113
+gradient boosting (model inicial),0.44,0.5,0.139,0.217,108
+gradient boosting (model inicial),0.46,0.51,0.131,0.209,100
+gradient boosting (model inicial),0.48,0.523,0.118,0.193,88
+gradient boosting (model inicial),0.5,0.538,0.108,0.18,78
+gradient boosting (model inicial),0.52,0.548,0.103,0.173,73
+gradient boosting (model inicial),0.54,0.594,0.098,0.168,64
+gradient boosting (model inicial),0.56,0.583,0.09,0.156,60
+gradient boosting (model inicial),0.58,0.596,0.08,0.141,52
+gradient boosting (model inicial),0.6,0.605,0.067,0.12,43
+basic (2n model),0.02,0.102,0.992,0.186,3769
+basic (2n model),0.04,0.122,0.936,0.216,2975
+basic (2n model),0.06,0.15,0.853,0.255,2210
+basic (2n model),0.08,0.172,0.753,0.281,1699
+basic (2n model),0.1,0.192,0.635,0.294,1289
+basic (2n model),0.12,0.207,0.555,0.301,1044
+basic (2n model),0.14,0.228,0.483,0.31,823
+basic (2n model),0.16,0.258,0.437,0.324,659
+basic (2n model),0.18,0.267,0.383,0.315,558
+basic (2n model),0.2,0.289,0.326,0.307,439
+basic (2n model),0.22,0.327,0.298,0.312,355
+basic (2n model),0.24,0.365,0.267,0.309,285
+basic (2n model),0.26,0.385,0.237,0.293,239
+basic (2n model),0.28,0.432,0.195,0.269,176
+basic (2n model),0.3,0.454,0.177,0.255,152
+basic (2n model),0.32,0.433,0.141,0.213,127
+basic (2n model),0.34,0.436,0.113,0.18,101
+basic (2n model),0.36,0.464,0.1,0.165,84
+basic (2n model),0.38,0.487,0.095,0.159,76
+basic (2n model),0.4,0.492,0.08,0.137,63
+basic (2n model),0.42,0.5,0.067,0.118,52
+basic (2n model),0.44,0.5,0.062,0.11,48
+basic (2n model),0.46,0.525,0.054,0.098,40
+basic (2n model),0.48,0.529,0.046,0.085,34
+basic (2n model),0.5,0.556,0.039,0.072,27
+basic (2n model),0.52,0.565,0.033,0.063,23
+basic (2n model),0.54,0.619,0.033,0.063,21
+basic (2n model),0.56,0.65,0.033,0.064,20
+basic (2n model),0.58,0.632,0.031,0.059,19
+basic (2n model),0.6,0.643,0.023,0.045,14
+configurable (2n model),0.02,0.111,0.977,0.199,3432
+configurable (2n model),0.04,0.135,0.905,0.235,2608
+configurable (2n model),0.06,0.165,0.838,0.276,1971
+configurable (2n model),0.08,0.191,0.751,0.305,1526
+configurable (2n model),0.1,0.221,0.689,0.335,1210
+configurable (2n model),0.12,0.248,0.614,0.354,963
+configurable (2n model),0.14,0.272,0.553,0.365,790
+configurable (2n model),0.16,0.305,0.506,0.381,645
+configurable (2n model),0.18,0.341,0.463,0.393,528
+configurable (2n model),0.2,0.365,0.427,0.393,455
+configurable (2n model),0.22,0.381,0.386,0.383,394
+configurable (2n model),0.24,0.405,0.357,0.38,343
+configurable (2n model),0.26,0.406,0.311,0.352,298
+configurable (2n model),0.28,0.423,0.288,0.343,265
+configurable (2n model),0.3,0.433,0.257,0.323,231
+configurable (2n model),0.32,0.452,0.231,0.306,199
+configurable (2n model),0.34,0.453,0.211,0.288,181
+configurable (2n model),0.36,0.463,0.195,0.275,164
+configurable (2n model),0.38,0.486,0.185,0.268,148
+configurable (2n model),0.4,0.523,0.172,0.259,128
+configurable (2n model),0.42,0.525,0.159,0.245,118
+configurable (2n model),0.44,0.571,0.154,0.243,105
+configurable (2n model),0.46,0.57,0.126,0.206,86
+configurable (2n model),0.48,0.557,0.113,0.188,79
+configurable (2n model),0.5,0.571,0.103,0.174,70
+configurable (2n model),0.52,0.557,0.087,0.151,61
+configurable (2n model),0.54,0.564,0.08,0.14,55
+configurable (2n model),0.56,0.531,0.067,0.119,49
+configurable (2n model),0.58,0.533,0.062,0.111,45
+configurable (2n model),0.6,0.541,0.051,0.094,37
+StatsBomb (benchmark),0.02,0.113,0.969,0.203,3332
+StatsBomb (benchmark),0.04,0.14,0.902,0.242,2516
+StatsBomb (benchmark),0.06,0.174,0.843,0.288,1889
+StatsBomb (benchmark),0.08,0.214,0.779,0.336,1416
+StatsBomb (benchmark),0.1,0.249,0.704,0.368,1101
+StatsBomb (benchmark),0.12,0.29,0.65,0.401,872
+StatsBomb (benchmark),0.14,0.319,0.602,0.417,734
+StatsBomb (benchmark),0.16,0.349,0.553,0.428,616
+StatsBomb (benchmark),0.18,0.365,0.506,0.424,540
+StatsBomb (benchmark),0.2,0.393,0.47,0.428,466
+StatsBomb (benchmark),0.22,0.417,0.437,0.427,408
+StatsBomb (benchmark),0.24,0.431,0.406,0.418,367
+StatsBomb (benchmark),0.26,0.455,0.375,0.411,321
+StatsBomb (benchmark),0.28,0.495,0.365,0.42,287
+StatsBomb (benchmark),0.3,0.506,0.324,0.395,249
+StatsBomb (benchmark),0.32,0.523,0.298,0.38,222
+StatsBomb (benchmark),0.34,0.542,0.28,0.369,201
+StatsBomb (benchmark),0.36,0.553,0.267,0.36,188
+StatsBomb (benchmark),0.38,0.576,0.252,0.351,170
+StatsBomb (benchmark),0.4,0.579,0.237,0.336,159
+StatsBomb (benchmark),0.42,0.596,0.216,0.317,141
+StatsBomb (benchmark),0.44,0.603,0.195,0.295,126
+StatsBomb (benchmark),0.46,0.634,0.183,0.283,112
+StatsBomb (benchmark),0.48,0.625,0.154,0.247,96
+StatsBomb (benchmark),0.5,0.632,0.141,0.231,87
+StatsBomb (benchmark),0.52,0.638,0.131,0.217,80
+StatsBomb (benchmark),0.54,0.667,0.123,0.208,72
+StatsBomb (benchmark),0.56,0.714,0.116,0.199,63
+StatsBomb (benchmark),0.58,0.736,0.1,0.176,53
+StatsBomb (benchmark),0.6,0.714,0.09,0.16,49

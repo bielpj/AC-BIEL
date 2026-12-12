@@ -1,0 +1,5 @@
+model,log_loss_mean,log_loss_std,brier_mean,brier_std,auc_mean,auc_std,xg_total,gols_reals
+StatsBomb (benchmark),0.2606,0.024,0.0734,0.0095,0.7994,0.0194,385.9196,389
+baseline (dist+angle),0.289,0.0293,0.082,0.0109,0.743,0.0237,388.2783,389
+gradient boosting,0.2874,0.0255,0.0805,0.0097,0.7544,0.0185,378.0858,389
+logistica completa,0.2757,0.0263,0.0783,0.0099,0.776,0.0118,387.9563,389

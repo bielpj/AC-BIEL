@@ -1,0 +1,13 @@
+name: projecte-xg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas>=2.2
+  - numpy>=1.26
+  - matplotlib>=3.9
+  - scikit-learn>=1.6
+  - joblib
+  - pip
+  - pip:
+      - statsbombpy
